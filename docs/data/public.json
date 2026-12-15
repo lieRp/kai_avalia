@@ -739,6 +739,38 @@
         "agreeWithKai": 0,
         "wantToTry": 0
       }
+    },
+    {
+      "id": "cake-1797375678937",
+      "bakeryId": "bak-1793109284477",
+      "slug": "cone-trufado-de-kitkat-centro",
+      "name": "Cone trufado de kitkat",
+      "category": "Fatia de Vitrine",
+      "flavorType": "",
+      "photos": [
+        "/uploads/kai-1797375671287-img-2138.jpg"
+      ],
+      "scoreFlavor": 2,
+      "scoreDough": 4,
+      "scoreTexture": 5,
+      "scoreFilling": 2,
+      "kaiVerdict": "Recheio de ganache parece q foi feito com aquele chocolate top\nNão tem nada de KitKat\nA crocancia única parte boa",
+      "sensoryNotes": {
+        "crumbPoint": "",
+        "mouthfeel": "",
+        "moisture": "",
+        "sweetness": ""
+      },
+      "approxPrice": 12,
+      "visitedAt": "2026-12-15",
+      "reevaluatedAt": null,
+      "reevaluationNote": "",
+      "editionYear": 2026,
+      "reactions": {
+        "waterInMouth": 0,
+        "agreeWithKai": 0,
+        "wantToTry": 0
+      }
     }
   ],
   "upcomingBakeries": [],
