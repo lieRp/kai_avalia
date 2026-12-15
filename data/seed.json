@@ -675,6 +675,38 @@
         "agreeWithKai": 0,
         "wantToTry": 0
       }
+    },
+    {
+      "id": "cake-1797372812770",
+      "bakeryId": "bak-1793109284477",
+      "slug": "pao-de-mel-centro",
+      "name": "Pão de mel",
+      "category": "Fatia de Vitrine",
+      "flavorType": "",
+      "photos": [
+        "/uploads/kai-1797372806931-image.jpg"
+      ],
+      "scoreFlavor": 4.5,
+      "scoreDough": 8,
+      "scoreTexture": 8,
+      "scoreFilling": 5,
+      "kaiVerdict": "O doce de leite parece ser barato\nO chocolate que cobre tem um leve gosto de gordura\nA massa do pão de pó é gostosa bem macia",
+      "sensoryNotes": {
+        "crumbPoint": "",
+        "mouthfeel": "",
+        "moisture": "",
+        "sweetness": ""
+      },
+      "approxPrice": 22,
+      "visitedAt": "2026-12-15",
+      "reevaluatedAt": null,
+      "reevaluationNote": "",
+      "editionYear": 2026,
+      "reactions": {
+        "waterInMouth": 0,
+        "agreeWithKai": 0,
+        "wantToTry": 0
+      }
     }
   ],
   "upcomingBakeries": [],
