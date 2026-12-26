@@ -453,6 +453,23 @@
       "description": ".",
       "isFeaturedPartner": false,
       "createdAt": "2026-11-06"
+    },
+    {
+      "id": "bak-1798319787872",
+      "slug": "ganache-salvador",
+      "name": "Ganache",
+      "neighborhood": "Salvador",
+      "address": "Bairro Salvador, Feira de Santana - BA",
+      "lat": -12.25553,
+      "lng": -38.95492,
+      "instagram": "",
+      "whatsapp": "",
+      "openingHours": "",
+      "priceRange": "$$",
+      "coverPhoto": "",
+      "description": "Confeitaria avaliada por Kai Tavares no bairro Salvador.",
+      "isFeaturedPartner": false,
+      "createdAt": "2026-12-26"
     }
   ],
   "cakes": [
@@ -763,6 +780,38 @@
       },
       "approxPrice": 12,
       "visitedAt": "2026-12-15",
+      "reevaluatedAt": null,
+      "reevaluationNote": "",
+      "editionYear": 2026,
+      "reactions": {
+        "waterInMouth": 0,
+        "agreeWithKai": 0,
+        "wantToTry": 0
+      }
+    },
+    {
+      "id": "cake-1798319787872",
+      "bakeryId": "bak-1798319787872",
+      "slug": "fatia-chocloate-salvador",
+      "name": "Fatia chocloate",
+      "category": "Fatia de Vitrine",
+      "flavorType": "",
+      "photos": [
+        "/uploads/kai-1798319722756-img-2363.jpg"
+      ],
+      "scoreFlavor": 10,
+      "scoreDough": 8,
+      "scoreTexture": 8,
+      "scoreFilling": 10,
+      "kaiVerdict": "Muito gostoso, massa soltinha recheio brilhoso e saboroso",
+      "sensoryNotes": {
+        "crumbPoint": "",
+        "mouthfeel": "",
+        "moisture": "",
+        "sweetness": ""
+      },
+      "approxPrice": 22,
+      "visitedAt": "2026-12-26",
       "reevaluatedAt": null,
       "reevaluationNote": "",
       "editionYear": 2026,
